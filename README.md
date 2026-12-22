@@ -1,6 +1,12 @@
 # LazyDuckLab Finance Data MCP
 
-Free, keyless, read-only remote MCP server for structured finance, crypto, and regulatory facts—covering 240+ entities, 1,600+ verified facts, and 26 jurisdictions with primary-source citations and freshness timestamps.
+Free, keyless, read-only remote MCP server for structured finance, crypto, and regulatory facts—covering 250 entities, 1,762 time-aware facts, 26 jurisdictions, and 7 categories, backed by 667 verified primary-source URLs with freshness timestamps.
+
+**Categories:** `agent-payment-rails`, `stablecoin-cards-offramps`, `blockchain-in-finance`, `regulation-eu`, `regulation-us`, `stablecoins`, `tokenized-property`.
+
+**Market Maps built on this data:**
+- [AI Agent Payment Rails & Wallets](https://www.lazyducklab.com/ai-agent-payment-rails-wallets/) (`agent-payment-rails`, 39 facts)
+- [Stablecoin Cards & Off-Ramps by Region](https://www.lazyducklab.com/stablecoin-cards-offramps-by-region/) (`stablecoin-cards-offramps`, 47 facts)
 
 - **Remote MCP Endpoint:** `https://api.lazyducklab.com/mcp` (Streamable HTTP, no API key required)
 - **Docs & Reference:** [lazyducklab.com/api](https://www.lazyducklab.com/api/)
