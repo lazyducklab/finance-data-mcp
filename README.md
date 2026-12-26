@@ -1,12 +1,13 @@
 # LazyDuckLab Finance Data MCP
 
-Free, keyless, read-only remote MCP server for structured finance, crypto, and regulatory facts—covering 250 entities, 1,762 time-aware facts, 26 jurisdictions, and 7 categories, backed by 667 verified primary-source URLs with freshness timestamps.
+Free, keyless, read-only remote MCP server for structured finance, crypto, and regulatory facts—covering 253 entities, 1,824 time-aware facts, 26 jurisdictions, and 8 categories, backed by 686 verified primary-source URLs with freshness timestamps.
 
-**Categories:** `agent-payment-rails`, `stablecoin-cards-offramps`, `blockchain-in-finance`, `regulation-eu`, `regulation-us`, `stablecoins`, `tokenized-property`.
+**Categories:** `agent-payment-rails`, `blockchain-in-finance`, `regulation-eu`, `regulation-us`, `stablecoin-cards-offramps`, `stablecoins`, `tokenized-property`, `tokenized-stocks`.
 
 **Market Maps built on this data:**
 - [AI Agent Payment Rails & Wallets](https://www.lazyducklab.com/ai-agent-payment-rails-wallets/) (`agent-payment-rails`, 39 facts)
 - [Stablecoin Cards & Off-Ramps by Region](https://www.lazyducklab.com/stablecoin-cards-offramps-by-region/) (`stablecoin-cards-offramps`, 47 facts)
+- [Tokenized Stocks: What "1:1 Backed" Hides](https://www.lazyducklab.com/quack-check-tokenized-stocks-what-1-1-backed-hides/) (`tokenized-stocks`, 508 facts / 489 current across 24 entities)
 
 - **Remote MCP Endpoint:** `https://api.lazyducklab.com/mcp` (Streamable HTTP, no API key required)
 - **Docs & Reference:** [lazyducklab.com/api](https://www.lazyducklab.com/api/)
@@ -97,3 +98,76 @@ Once connected, ask your AI assistant:
 - **Anti-staleness:** Exact entity and fact counts grow continuously; call `list_catalog` or check [`/api/v1/health`](https://api.lazyducklab.com/api/v1/health) for live numbers.
 - **Privacy:** Read-only and keyless. No cookies, no user accounts, no IP logging, and no query-text storage. See the [Privacy Notice](https://www.lazyducklab.com/about/#privacy).
 - **License & Use:** Informational reference data with primary-source citations. Not financial, tax, or legal advice.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
