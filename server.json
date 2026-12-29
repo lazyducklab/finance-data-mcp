@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lazyducklab/finance-data",
+  "title": "LazyDuckLab Finance Data",
+  "description": "Source-linked facts: stablecoin cards, off-ramps, agent payments, exchanges, tokenized assets, MiCA",
+  "version": "1.0.2",
+  "websiteUrl": "https://www.lazyducklab.com/api/",
+  "repository": {"url": "https://github.com/lazyducklab/finance-data-mcp", "source": "github"},
+  "remotes": [{"type": "streamable-http", "url": "https://api.lazyducklab.com/mcp"}]
+}
