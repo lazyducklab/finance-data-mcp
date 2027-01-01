@@ -3,8 +3,25 @@
   "name": "com.lazyducklab/finance-data",
   "title": "LazyDuckLab Finance Data",
   "description": "Source-linked facts: stablecoin cards, off-ramps, agent payments, exchanges, tokenized assets, MiCA",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://www.lazyducklab.com/api/",
-  "repository": {"url": "https://github.com/lazyducklab/finance-data-mcp", "source": "github"},
-  "remotes": [{"type": "streamable-http", "url": "https://api.lazyducklab.com/mcp"}]
+  "repository": {
+    "url": "https://github.com/lazyducklab/finance-data-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.lazyducklab.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://storage.ghost.io/c/6a/67/6a6703d4-997d-4db0-97c3-7d5075806ef5/content/images/2027/01/lazyducklab-logo-petrol-on-yellow-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
 }
